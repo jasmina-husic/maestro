@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it" data-base="/maestro/">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; worker-src 'self'; form-action 'none'; base-uri 'none'" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Area riservata</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/maestro/accesso/accesso.css" />
+    <script src="/maestro/accesso/accesso.js" defer></script>
+  </head>
+  <body>
+    <main class="scheda">
+      <h1>Area riservata</h1>
+      <p class="sotto">Accesso solo per utenti autorizzati. <span lang="en">Restricted area: authorised users only.</span></p>
+
+      <form id="accesso" novalidate>
+        <label for="utente">Nome utente <span lang="en" class="en">username</span></label>
+        <input id="utente" name="username" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required />
+
+        <label for="password">Password <span lang="en" class="en">password</span></label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required aria-describedby="errore" />
+
+        <label class="riga"><input id="mostra" type="checkbox" /> Mostra la password <span lang="en" class="en">show</span></label>
+
+        <button id="entra" type="submit">Entra <span lang="en" class="en">sign in</span></button>
+
+        <p id="stato" class="stato" role="status" aria-live="polite"></p>
+        <p id="errore" class="errore" role="alert" hidden></p>
+      </form>
+
+      <details>
+        <summary>Aiuto <span lang="en" class="en">help</span></summary>
+        <p>Dopo l'accesso resti connessa/o su questo dispositivo finche' non scegli «Esci». Su un dispositivo condiviso esci sempre alla fine: chiudere il browser non basta.</p>
+        <p>Serve un browser con i service worker attivi: le finestre anonime/private di alcuni browser li disattivano e qui l'accesso non funziona.</p>
+        <p lang="en">After signing in you stay signed in on this device until you choose «Esci» (sign out); closing the browser does not sign you out. Private/incognito windows that disable service workers are not supported.</p>
+      </details>
+      <noscript><p class="errore">Serve JavaScript. <span lang="en">JavaScript is required.</span></p></noscript>
+    </main>
+  </body>
+</html>
